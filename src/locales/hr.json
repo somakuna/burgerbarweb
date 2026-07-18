@@ -1,0 +1,51 @@
+{
+  "nav": {
+    "menu": "Cjenik",
+    "gallery": "Galerija",
+    "about": "O nama",
+    "locations": "Lokacije",
+    "contact": "Kontakt",
+    "order": "Naruči"
+  },
+  "menu": {
+    "kicker": "Now that's a burger!",
+    "title": "Cjenik",
+    "note": "Sve pljeskavice pečemo MEDIUM RARE. Želite li well done, javite pri narudžbi. Količine su ograničene. Cijene u eurima, PDV uključen."
+  },
+  "gallery": {
+    "kicker": "Zagrizi pogledom",
+    "title": "Galerija"
+  },
+  "about": {
+    "kicker": "O nama",
+    "title": "Priča koja traje i usavršava se.",
+    "lead": "Preko 10 godina pečemo burgere u Zagrebu. Ista strast, sve bolji zalogaj.",
+    "stat1": "Godina s vama",
+    "stat2": "Lokacije u Zagrebu",
+    "stat3": "Burger Fest pobjede"
+  },
+  "loc": {
+    "kicker": "Nađi nas",
+    "title": "Lokacije",
+    "address": "Adresa",
+    "hours": "Radno vrijeme",
+    "phone": "Telefon",
+    "navigate": "Otvori navigaciju"
+  },
+  "footer": {
+    "visit": "Posjeti nas",
+    "follow": "Prati nas"
+  },
+  "hero": {
+    "kicker": "Burger Bar Zagreb",
+    "title": "Now that's a burger!",
+    "lead": "Ručno rađeni burgeri, vrhunske namirnice i okus zbog kojeg se vraćaš. Dobrodošao u Burger Bar Zagreb.",
+    "ctaMenu": "Pogledaj meni",
+    "ctaOrder": "Naruči putem Wolta",
+    "scroll": "Scrollaj"
+  },
+  "meta": {
+    "title": "Burger Bar Zagreb — Now that's a burger!",
+    "description": "Burger Bar Zagreb — premium ručno rađeni burgeri u srcu Zagreba. Vrhunske namirnice, nezaboravan okus. Naruči putem Wolta ili nas posjeti."
+  }
+}

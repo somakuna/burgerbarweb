@@ -1,0 +1,51 @@
+{
+  "nav": {
+    "menu": "Menu",
+    "gallery": "Gallery",
+    "about": "About",
+    "locations": "Locations",
+    "contact": "Contact",
+    "order": "Order"
+  },
+  "menu": {
+    "kicker": "Now that's a burger!",
+    "title": "Menu",
+    "note": "All patties are cooked MEDIUM RARE. Prefer well done? Let us know when ordering. Quantities are limited. Prices in euro, VAT included."
+  },
+  "gallery": {
+    "kicker": "A bite for the eyes",
+    "title": "Gallery"
+  },
+  "about": {
+    "kicker": "About",
+    "title": "A story that lasts — and keeps getting better.",
+    "lead": "For over 10 years we've been grilling burgers in Zagreb. Same passion, an ever better bite.",
+    "stat1": "Years with you",
+    "stat2": "Locations in Zagreb",
+    "stat3": "Burger Fest wins"
+  },
+  "loc": {
+    "kicker": "Find us",
+    "title": "Locations",
+    "address": "Address",
+    "hours": "Opening hours",
+    "phone": "Phone",
+    "navigate": "Open navigation"
+  },
+  "footer": {
+    "visit": "Visit us",
+    "follow": "Follow us"
+  },
+  "hero": {
+    "kicker": "Burger Bar Zagreb",
+    "title": "Now that's a burger!",
+    "lead": "Hand-crafted burgers, premium ingredients and a taste that brings you back. Welcome to Burger Bar Zagreb.",
+    "ctaMenu": "See the menu",
+    "ctaOrder": "Order on Wolt",
+    "scroll": "Scroll"
+  },
+  "meta": {
+    "title": "Burger Bar Zagreb — Now that's a burger!",
+    "description": "Burger Bar Zagreb — premium hand-crafted burgers in the heart of Zagreb. Top ingredients, unforgettable taste. Order on Wolt or visit us."
+  }
+}

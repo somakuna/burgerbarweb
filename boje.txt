@@ -1,0 +1,11 @@
+Pozadina
+#F9EDD9
+
+ZLENENA
+#134230
+
+CRVENA
+#8B181F
+
+ŽUTA
+#F8922E

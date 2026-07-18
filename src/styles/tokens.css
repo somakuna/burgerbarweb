@@ -1,0 +1,37 @@
+:root {
+  /* Brand boje (README) */
+  --c-bg: #f9edd9;
+  --c-green: #134230;
+  --c-red: #8b181f;
+  --c-orange: #f8922e;
+
+  /* Derivati (nijanse kroz opacity/mix — bez novih glavnih boja) */
+  --c-green-90: color-mix(in srgb, var(--c-green) 90%, transparent);
+  --c-green-12: color-mix(in srgb, var(--c-green) 12%, transparent);
+  --c-ink: var(--c-green);
+  --c-ink-soft: color-mix(in srgb, var(--c-green) 68%, var(--c-bg));
+
+  /* Tipografija */
+  --font-display: "Pluto Cond", "Pluto", system-ui, sans-serif;
+  --font-sans: "Pluto", system-ui, -apple-system, sans-serif;
+
+  /* Fluid type scale (clamp — bez media querya) */
+  --step--1: clamp(0.83rem, 0.78rem + 0.25vw, 0.95rem);
+  --step-0: clamp(1rem, 0.94rem + 0.3vw, 1.15rem);
+  --step-1: clamp(1.3rem, 1.1rem + 1vw, 1.9rem);
+  --step-2: clamp(1.9rem, 1.4rem + 2.4vw, 3.2rem);
+  --step-display: clamp(3.2rem, 1.2rem + 9.5vw, 12rem);
+
+  /* Ritam i layout */
+  --space-section: clamp(5rem, 3rem + 9vw, 11rem);
+  --gutter: clamp(1.25rem, 0.6rem + 2.4vw, 3rem);
+  --content-max: 84rem;
+  --radius: 0;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-io: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur: 0.7s;
+
+  --header-h: 5rem;
+}

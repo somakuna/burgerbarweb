@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="hr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#F9EDD9" />
+
+    <title>Burger Bar Zagreb — Now that's a burger!</title>
+    <meta
+      name="description"
+      content="Burger Bar Zagreb — premium ručno rađeni burgeri u srcu Zagreba. Vrhunske namirnice, nezaboravan okus. Naruči putem Wolta ili nas posjeti."
+    />
+    <link rel="canonical" href="https://burgerbar.hr/" />
+
+    <!-- Jezici -->
+    <link rel="alternate" hreflang="hr" href="https://burgerbar.hr/" />
+    <link rel="alternate" hreflang="en" href="https://burgerbar.hr/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://burgerbar.hr/" />
+
+    <!-- Favicons -->
+    <link rel="icon" href="/favicon/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="/favicon/site.webmanifest" />
+
+    <!-- Preload primarnog fonta (LCP naslov) -->
+    <link
+      rel="preload"
+      href="/fonts/PlutoCondBlack.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="restaurant.restaurant" />
+    <meta property="og:site_name" content="Burger Bar Zagreb" />
+    <meta property="og:title" content="Burger Bar Zagreb — Now that's a burger!" />
+    <meta
+      property="og:description"
+      content="Premium ručno rađeni burgeri u srcu Zagreba. Now that's a burger!"
+    />
+    <meta property="og:url" content="https://burgerbar.hr/" />
+    <meta property="og:locale" content="hr_HR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:image" content="https://burgerbar.hr/favicon/web-app-manifest-512x512.png" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Burger Bar Zagreb — Now that's a burger!" />
+    <meta
+      name="twitter:description"
+      content="Premium ručno rađeni burgeri u srcu Zagreba."
+    />
+    <meta name="twitter:image" content="https://burgerbar.hr/favicon/web-app-manifest-512x512.png" />
+
+    <!-- Structured Data: Restaurant / LocalBusiness / Organization -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://burgerbar.hr/#organization",
+            "name": "Burger Bar Zagreb",
+            "url": "https://burgerbar.hr/",
+            "slogan": "Now that's a burger!",
+            "logo": "https://burgerbar.hr/favicon/web-app-manifest-512x512.png",
+            "sameAs": [
+              "https://www.facebook.com/bbzagreb",
+              "https://www.instagram.com/burgerbarzagreb/",
+              "https://wolt.com/hr/hrv/zagreb/restaurant/burger-bar-novi-zagreb"
+            ]
+          },
+          {
+            "@type": "Restaurant",
+            "@id": "https://burgerbar.hr/#novi-zagreb",
+            "name": "Burger Bar Zagreb — Novi Zagreb",
+            "parentOrganization": { "@id": "https://burgerbar.hr/#organization" },
+            "url": "https://burgerbar.hr/",
+            "servesCuisine": ["Burgers", "American", "Fast Food"],
+            "priceRange": "€€",
+            "image": "https://burgerbar.hr/favicon/web-app-manifest-512x512.png",
+            "openingHours": "Mo-Su 10:30-24:00",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Avenija Dubrovnik 15",
+              "addressLocality": "Zagreb",
+              "postalCode": "10000",
+              "addressCountry": "HR"
+            }
+          },
+          {
+            "@type": "Restaurant",
+            "@id": "https://burgerbar.hr/#zavrtnica",
+            "name": "Burger Bar Zagreb — Zavrtnica",
+            "parentOrganization": { "@id": "https://burgerbar.hr/#organization" },
+            "url": "https://burgerbar.hr/",
+            "servesCuisine": ["Burgers", "American", "Fast Food"],
+            "priceRange": "€€",
+            "image": "https://burgerbar.hr/favicon/web-app-manifest-512x512.png",
+            "openingHours": "Mo-Su 10:00-23:00",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Zavrtnica 17",
+              "addressLocality": "Zagreb",
+              "postalCode": "10000",
+              "addressCountry": "HR"
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="u-skip-link" href="#glavni-sadrzaj">Preskoči na sadržaj</a>
+    <div id="app"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

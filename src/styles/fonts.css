@@ -1,0 +1,46 @@
+/* Pluto — primarni brand font (custom, licenca u /public/fonts) */
+
+@font-face {
+  font-family: "Pluto";
+  src: url("/fonts/PlutoRegular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pluto";
+  src: url("/fonts/PlutoMedium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pluto";
+  src: url("/fonts/PlutoBold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pluto";
+  src: url("/fonts/PlutoBlack.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Condensed — za velike display naslove */
+@font-face {
+  font-family: "Pluto Cond";
+  src: url("/fonts/PlutoCondBold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pluto Cond";
+  src: url("/fonts/PlutoCondBlack.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

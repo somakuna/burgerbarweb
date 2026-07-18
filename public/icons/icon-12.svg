@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW (OEM Version) -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="31.4785mm" height="31.4787mm" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 724.62 724.63"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil0 {fill:#134230}
+    .fil1 {fill:#F8922E}
+   ]]>
+  </style>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="_1339795978880">
+   <path class="fil0" d="M-0 165.02c0,25.62 20.95,46.57 46.56,46.57 119.37,-4.72 129.61,114.81 172.23,111.96 50.52,-3.37 66.12,-51.29 130.06,-56.75 7.92,-0.67 19,-0.67 26.91,0 63.94,5.46 79.54,53.37 130.07,56.75 42.61,2.85 52.86,-116.68 172.22,-111.96 25.61,0 46.57,-20.95 46.57,-46.57l0 -165.02 -362.31 0 -362.31 0 0 165.02z"/>
+   <path class="fil1" d="M362.31 362.31c-200.1,0 -362.31,162.21 -362.31,362.31l724.62 0c0,-200.11 -162.22,-362.31 -362.32,-362.31z"/>
+  </g>
+ </g>
+</svg>
