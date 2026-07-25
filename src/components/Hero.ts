@@ -43,8 +43,6 @@ export function Hero(): string {
       </div>
 
       <figure class="hero__photo" data-hero-photo>
-        <img class="hero__photo-img" src="/images/velesajam.png"
-          alt="Burger Bar Velesajam — lokal s neonskim natpisom noću" decoding="async" fetchpriority="high" />
         <img class="hero__photo-man" src="/icons/burger_man.svg" alt="" aria-hidden="true" />
       </figure>
     </div>
@@ -112,6 +110,22 @@ export function initHero(): void {
       delay: i * 0.2,
     });
   });
+
+  // Burger man raste i rotira se dok scrollaš prema dolje
+  const man = hero.querySelector<HTMLElement>(".hero__photo-man");
+  if (man) {
+    gsap.to(man, {
+      scale: 2.1,
+      rotate: 14,
+      ease: "none",
+      scrollTrigger: {
+        trigger: hero,
+        start: "top top",
+        end: "center top", // završi na pola hero-scrolla → brže povećanje
+        scrub: true,
+      },
+    });
+  }
 
   // Scroll parallax (background dubina)
   gsap.to(depthEls, {
